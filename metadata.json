@@ -1,0 +1,8 @@
+{
+  "name": "WIPL - Corporate Manufacturing Website",
+  "description": "Professional corporate website for Warehouse International Pvt. Ltd. (WIPL), showcasing manufacturing excellence in Audio, Appliances, and Personal Care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
